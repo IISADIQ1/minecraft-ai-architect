@@ -32,7 +32,7 @@
 
 - **البناء بالوصف:** بيوت وقلاع ومساجد وأبراج، ومعها جبل أو نهر أو ميناء لو طلبت. يطلع لك أكثر من تصميم، وتحت كل واحد قائمة باللي تحقق من طلبك.
 - **من صورة أو ملف 3D:** ارفع صورة، أو ملف OBJ أو GLB أو STL، ويتحول إلى بلوكات.
-- **التصدير:** `.schem` و `.litematic` و `.nbt` و `.schematic`، لإصدارات جافا من 1.16.5 إلى 26.4.1.
+- **التصدير:** <code dir="ltr">.schem</code> و <code dir="ltr">.litematic</code> و <code dir="ltr">.nbt</code> لإصدارات جافا من 1.16.5 إلى 26.4.1، و <code dir="ltr">.schematic</code> القديم لبلوكات ما قبل 1.13.
 - **السكنات والباكات:** محرر سكنات، صورة إلى سكن، صانع ريسورس باك، دمج الباكات وتحديثها، لوحات وتوتم وأصوات وخطوط.
 - **الأوامر والداتا باك:** دروع، ألعاب نارية، متجر قروي، بانرات، وصفات صناعة وإنجازات.
 - **الخرائط والحاسبات:** خريطة السيد، تشنكات السلايم، بوابة النذر، الخبرة والبوشنات.
@@ -51,7 +51,7 @@
 
 ### بالكتابة والصور
 
-**1. حمّل الملف.** افتح [صفحة أحدث نسخة](https://github.com/IISADIQ1/minecraft-ai-architect/releases/latest)، وانزل تحت لين كلمة **Assets**. اضغط الملف اللي اسمه `Minecraft-AI-Architect-Setup` وآخره `.exe`، وحجمه تقريباً 150 ميقا. ملفات `.blockmap` و `latest.yml` و Source code ما تحتاجها.
+**1. حمّل الملف.** افتح [صفحة أحدث نسخة](https://github.com/IISADIQ1/minecraft-ai-architect/releases/latest)، وانزل تحت لين كلمة **Assets**. اضغط الملف اللي اسمه `Minecraft-AI-Architect-Setup` وآخره <code dir="ltr">.exe</code>، وحجمه تقريباً 150 ميقا. ملفات <code dir="ltr">.blockmap</code> و `latest.yml` و Source code ما تحتاجها.
 
 <img src="docs/images/step1.webp" width="100%" alt="الملف المطلوب في قائمة Assets">
 
@@ -69,7 +69,7 @@
 
 > ويندوز يطلع هالشاشة لأن البرنامج ما عليه توقيع رقمي. حمّله من هذي الصفحة بس، ولا تكمل إذا جاك الملف من مكان ثاني.
 
-**5. خله يتثبت لحاله**، وبعدها افتحه من أيقونته على سطح المكتب. أول مرة ياخذ وقت أطول لأنه ينزّل صور البلوكات من سيرفرات ماينكرافت، فخل النت شغّال ولا تسكره.
+**5. خله يتثبت لحاله**، وبعدها افتحه من أيقونته على سطح المكتب. أول مرة ياخذ وقت أطول، فلا تسكره. وخل النت شغّال عشان تنزل صور البلوكات.
 
 <img src="docs/images/step5.webp" width="100%" alt="أيقونة البرنامج وشاشة الفتح">
 
@@ -97,7 +97,7 @@
 
 ## English
 
-Minecraft AI Architect is a free Windows app for Minecraft Java. Describe a building, and it designs it block by block. Edit the result in 3D, put it in your world, or export it as `.schem`, `.litematic`, `.nbt` or `.schematic`. It also has skin, resource pack and command tools, a 3D seed map, and a community for sharing builds. The interface is in Arabic and English.
+Minecraft AI Architect is a free Windows app for Minecraft Java. Describe a building, and it designs it block by block. Edit the result in 3D, put it in your world, or export it as `.schem`, `.litematic` or `.nbt` (or the old `.schematic` for pre-1.13 blocks). It also has skin, resource pack and command tools, a 3D seed map, and a community for sharing builds. The interface is in Arabic and English.
 
 **Install**
 
