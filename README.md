@@ -1,2 +1,113 @@
-# minecraft-ai-architect
-Minecraft AI Architect - describe a building, get Miecraft blocks. Download the installer from Releases.
+<div dir="rtl">
+
+<img src="docs/images/banner.webp" width="100%" alt="Minecraft AI Architect: اكتب وصف مبنى والبرنامج يبنيه لك">
+
+<h1 align="center">Minecraft AI Architect</h1>
+
+<p align="center">
+<b><a href="https://github.com/IISADIQ1/minecraft-ai-architect/releases/latest">⬇️ حمّل البرنامج</a></b>
+&nbsp;·&nbsp; <a href="#install">شرح التحميل</a>
+&nbsp;·&nbsp; <a href="https://www.youtube.com/shorts/NHZAJI81T4M">الشرح بالفيديو</a>
+&nbsp;·&nbsp; <a href="#english">English</a>
+</p>
+
+برنامج ويندوز مجاني لماينكرافت جافا. تكتب وصف المبنى اللي تبيه، والبرنامج يصممه ويبنيه بلوك بلوك. تعدّله في محرر ثلاثي الأبعاد، وبعدها تحطه في عالمك أو تصدّره ملف. ومعه أدوات للسكنات والريسورس باكات والأوامر، ومجتمع تنشر فيه مبانيك.
+
+## وش تقدر تسوي فيه
+
+<table>
+<tr>
+<td width="50%"><img src="docs/images/f-describe.webp" alt="صفحة إنشاء مبنى بالوصف أو بالأسئلة"></td>
+<td width="50%"><img src="docs/images/f-editor.webp" alt="محرر المباني ثلاثي الأبعاد"></td>
+</tr>
+<tr>
+<td><img src="docs/images/f-tools.webp" alt="قائمة الأدوات"></td>
+<td><img src="docs/images/f-seed.webp" alt="خريطة السيد ثلاثية الأبعاد"></td>
+</tr>
+<tr>
+<td><img src="docs/images/f-skins.webp" alt="محرر السكنات"></td>
+<td><img src="docs/images/f-community.webp" alt="صفحة المجتمع"></td>
+</tr>
+</table>
+
+- **البناء بالوصف:** بيوت وقلاع ومساجد وأبراج، ومعها جبل أو نهر أو ميناء لو طلبت. يطلع لك أكثر من تصميم، وتحت كل واحد قائمة باللي تحقق من طلبك.
+- **من صورة أو ملف 3D:** ارفع صورة، أو ملف OBJ أو GLB أو STL، ويتحول إلى بلوكات.
+- **التصدير:** `.schem` و `.litematic` و `.nbt` و `.schematic`، لإصدارات جافا من 1.16.5 إلى 26.4.1.
+- **السكنات والباكات:** محرر سكنات، صورة إلى سكن، صانع ريسورس باك، دمج الباكات وتحديثها، لوحات وتوتم وأصوات وخطوط.
+- **الأوامر والداتا باك:** دروع، ألعاب نارية، متجر قروي، بانرات، وصفات صناعة وإنجازات.
+- **الخرائط والحاسبات:** خريطة السيد، تشنكات السلايم، بوابة النذر، الخبرة والبوشنات.
+
+الأدوات اللي مكتوب عليها "قريباً" داخل البرنامج ما انفتحت للحين.
+
+<a id="install"></a>
+
+## شرح التحميل والتثبيت
+
+### بالفيديو
+
+<p align="center">
+<a href="https://www.youtube.com/shorts/NHZAJI81T4M"><img src="docs/images/video.webp" width="640" alt="شاهد شرح التحميل بالفيديو على يوتيوب"></a>
+</p>
+
+### بالكتابة والصور
+
+**1. حمّل الملف.** افتح [صفحة أحدث نسخة](https://github.com/IISADIQ1/minecraft-ai-architect/releases/latest)، وانزل تحت لين كلمة **Assets**. اضغط الملف اللي اسمه `Minecraft-AI-Architect-Setup` وآخره `.exe`، وحجمه تقريباً 150 ميقا. ملفات `.blockmap` و `latest.yml` و Source code ما تحتاجها.
+
+<img src="docs/images/step1.webp" width="100%" alt="الملف المطلوب في قائمة Assets">
+
+**2. لو المتصفح سألك، اضغط Keep** (بالعربي: احتفاظ).
+
+<img src="docs/images/step2.webp" width="100%" alt="زر Keep في المتصفح">
+
+**3. افتح الملف.** ممكن تطلع لك شاشة زرقا مكتوب فيها Windows protected your PC. اضغط **More info** (مزيد من المعلومات).
+
+<img src="docs/images/step3.webp" width="100%" alt="زر More info في شاشة ويندوز">
+
+**4. اضغط Run anyway** (التشغيل على أي حال).
+
+<img src="docs/images/step4.webp" width="100%" alt="زر Run anyway في شاشة ويندوز">
+
+> ويندوز يطلع هالشاشة لأن البرنامج ما عليه توقيع رقمي. حمّله من هذي الصفحة بس، ولا تكمل إذا جاك الملف من مكان ثاني.
+
+**5. خله يتثبت لحاله**، وبعدها افتحه من أيقونته على سطح المكتب. أول مرة ياخذ وقت أطول لأنه ينزّل صور البلوكات من سيرفرات ماينكرافت، فخل النت شغّال ولا تسكره.
+
+<img src="docs/images/step5.webp" width="100%" alt="أيقونة البرنامج وشاشة الفتح">
+
+**6. سجّل دخولك** بحساب Google أو Discord، أو سوّ حساب بإيميلك.
+
+<img src="docs/images/step6.webp" width="100%" alt="شاشة تسجيل الدخول">
+
+الصور من 2 إلى 4 مرسومة للتوضيح، فممكن يختلف الشكل شوي عندك.
+
+## أسئلة تتكرر
+
+**وش يحتاج جهازي؟** ويندوز 10 أو 11 (64 بت) واتصال بالإنترنت.
+
+**كيف أحدّثه؟** ما تسوي شي. البرنامج ينزّل النسخة الجديدة بنفسه، ويثبتها لما توافق أو تسكر البرنامج.
+
+**لازم مفتاح ذكاء اصطناعي؟** لا، البناء بالوصف يشتغل بدونه. لو أضفت مفتاحك من Groq أو Gemini في الإعدادات يفهم الوصف أحسن، وبعض الميزات مثل نسخ مشهد كامل من صورة تحتاجه.
+
+**وين تنحفظ مشاريعي؟** في جهازك. اللي تنشره في المجتمع بس يشوفه غيرك. التفاصيل في [سياسة الخصوصية](PRIVACY.md).
+
+**واجهتك مشكلة؟** اضغط أيقونة السماعة فوق داخل البرنامج، أو [اكتبها هنا](https://github.com/IISADIQ1/minecraft-ai-architect/issues).
+
+</div>
+
+<a id="english"></a>
+
+## English
+
+Minecraft AI Architect is a free Windows app for Minecraft Java. Describe a building, and it designs it block by block. Edit the result in 3D, put it in your world, or export it as `.schem`, `.litematic`, `.nbt` or `.schematic`. It also has skin, resource pack and command tools, a 3D seed map, and a community for sharing builds. The interface is in Arabic and English.
+
+**Install**
+
+1. Open the [latest release](https://github.com/IISADIQ1/minecraft-ai-architect/releases/latest), scroll to **Assets** and download the file ending in `.exe` (about 150 MB).
+2. If your browser asks, choose **Keep**.
+3. Open the file. If Windows shows a blue screen, choose **More info**, then **Run anyway**. It appears because the app is not code-signed, so only use the file from this page.
+4. Open the app from your desktop and sign in with Google, Discord or email. The first start takes longer.
+
+Needs 64-bit Windows 10 or 11. Updates install through the app.
+
+---
+
+<sub>Not affiliated with Mojang or Microsoft. · غير تابع لشركة Mojang أو Microsoft.</sub>
