@@ -7,6 +7,7 @@
 <p align="center">
 <b><a href="https://github.com/IISADIQ1/minecraft-ai-architect/releases/latest">⬇️ حمّل البرنامج</a></b>
 &nbsp;·&nbsp; <a href="#install">شرح التحميل</a>
+&nbsp;·&nbsp; <a href="#update">طريقة التحديث</a>
 &nbsp;·&nbsp; <a href="https://www.youtube.com/shorts/NHZAJI81T4M">الشرح بالفيديو</a>
 &nbsp;·&nbsp; <a href="#english">English</a>
 </p>
@@ -38,6 +39,12 @@
 - **الخرائط والحاسبات:** خريطة السيد، تشنكات السلايم، بوابة النذر، الخبرة والبوشنات.
 
 الأدوات اللي مكتوب عليها "قريباً" داخل البرنامج ما انفتحت للحين.
+
+## الجديد في 1.1.3
+
+<img src="docs/images/new-1.1.3.webp" width="100%" alt="الجديد في 1.1.3: مكتبة الايتمات، المجلدات، المشي داخل المبنى، الموسيقى، وين راحت مساحتي، وفرشاة البيوت قريباً">
+
+كل التفاصيل في [صفحة الإصدار](https://github.com/IISADIQ1/minecraft-ai-architect/releases/latest).
 
 <a id="install"></a>
 
@@ -78,6 +85,20 @@
 <img src="docs/images/step6.webp" width="100%" alt="شاشة تسجيل الدخول">
 
 الصور من 2 إلى 4 مرسومة للتوضيح، فممكن يختلف الشكل شوي عندك.
+
+<a id="update"></a>
+
+## طريقة التحديث
+
+عندك البرنامج من قبل؟ ما تحتاج تحمّله من جديد.
+
+<img src="docs/images/update.webp" width="100%" alt="ثلاث خطوات: افتح البرنامج، كمّل شغلك، واضغط أعد التشغيل وحدّث">
+
+1. افتح البرنامج والنت شغّال. التحديث ينزل بروحه.
+2. كمّل شغلك، ونافذة صغيرة تعرض لك النسبة.
+3. اضغط **أعد التشغيل وحدّث**. البرنامج يرجع يفتح لحاله، ومشاريعك مثل ما هي. لو ضغطت "بعدين"، يتثبت لما تسكر البرنامج.
+
+ما نزل بروحه؟ حمّل [أحدث نسخة](https://github.com/IISADIQ1/minecraft-ai-architect/releases/latest) وثبّتها فوق القديمة.
 
 ## أسئلة تتكرر
 
