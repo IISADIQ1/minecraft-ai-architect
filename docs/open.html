@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Minecraft AI Architect</title>
 <meta property="og:title" content="Minecraft AI Architect">
-<meta property="og:description" content="افتح المبنى في البرنامج">
+<meta property="og:description" content="افتحه في البرنامج">
 <style>
   :root { color-scheme: dark; }
   body { margin: 0; min-height: 100vh; display: grid; place-items: center; font-family: system-ui, "Segoe UI", Tahoma, sans-serif;
@@ -22,15 +22,17 @@
 </head>
 <body>
 <div class="box">
-  <h1>نفتح لك المبنى في البرنامج…</h1>
+  <h1 id="what">نفتحه لك في البرنامج…</h1>
   <p>إذا ما انفتح البرنامج، اضغط «افتح في البرنامج». وإذا ما عندك البرنامج، حمّله من الزر الثاني.</p>
   <a class="open" id="open" href="#">🎮 افتح في البرنامج</a>
   <a class="get" href="https://github.com/IISADIQ1/minecraft-ai-architect/releases/latest">⬇️ حمّل البرنامج</a>
 </div>
 <script>
-  // only a building id is passed on: letters, digits and dashes
-  var b = (new URLSearchParams(location.search).get("b") || "").replace(/[^A-Za-z0-9-]/g, "").slice(0, 64);
-  var link = "minecraft-ai://building/" + b;
+  // ?b=<building>, ?skin=<skin> or ?pack=<resource pack>; only its id is passed on: letters, digits and dashes
+  var q = new URLSearchParams(location.search), kind = q.has("skin") ? "skin" : q.has("pack") ? "pack" : "building";
+  var b = (q.get(kind === "building" ? "b" : kind) || "").replace(/[^A-Za-z0-9-]/g, "").slice(0, 64);
+  var link = "minecraft-ai://" + kind + "/" + b;
+  document.getElementById("what").textContent = "نفتح لك " + { building: "المبنى", skin: "السكن", pack: "الريسورس باك" }[kind] + " في البرنامج…";
   document.getElementById("open").href = link;
   if (b) setTimeout(function () { location.href = link; }, 300);
 </script>
