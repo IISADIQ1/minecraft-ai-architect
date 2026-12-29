@@ -9,6 +9,7 @@
 &nbsp;·&nbsp; <a href="#install">شرح التحميل</a>
 &nbsp;·&nbsp; <a href="#update">طريقة التحديث</a>
 &nbsp;·&nbsp; <a href="https://www.youtube.com/shorts/NHZAJI81T4M">الشرح بالفيديو</a>
+&nbsp;·&nbsp; <a href="https://discord.gg/MzqXhuHAx8">سيرفر الدسكورد</a>
 &nbsp;·&nbsp; <a href="#english">English</a>
 </p>
 
@@ -36,13 +37,13 @@
 - **التصدير:** <code dir="ltr">.schem</code> و <code dir="ltr">.litematic</code> و <code dir="ltr">.nbt</code> لإصدارات جافا من 1.16.5 إلى 26.4.1، و <code dir="ltr">.schematic</code> القديم لبلوكات ما قبل 1.13.
 - **السكنات والباكات:** محرر سكنات، صورة إلى سكن، صانع ريسورس باك، دمج الباكات وتحديثها، لوحات وتوتم وأصوات وخطوط.
 - **الأوامر والداتا باك:** دروع، ألعاب نارية، متجر قروي، بانرات، وصفات صناعة وإنجازات.
-- **الخرائط والحاسبات:** خريطة السيد، تشنكات السلايم، بوابة النذر، الخبرة والبوشنات.
+- **الخرائط والحاسبات:** خريطة السيد (جافا وبيدروك)، تشنكات السلايم، بوابة النذر، الخبرة والبوشنات.
 
 الأدوات اللي مكتوب عليها "قريباً" داخل البرنامج ما انفتحت للحين.
 
-## الجديد في 1.1.3
+## الجديد في 1.1.4
 
-<img src="docs/images/new-1.1.3.webp" width="100%" alt="الجديد في 1.1.3: مكتبة الايتمات، المجلدات، المشي داخل المبنى، الموسيقى، وين راحت مساحتي، وفرشاة البيوت قريباً">
+<img src="docs/images/new-1.1.4.webp" width="100%" alt="الجديد في 1.1.4: خيال واسع، خريطة السيد للبيدروك، أدوات البيدروك، سكن من وصفك، لوحة الألوان، وفرشاة البيوت قريباً">
 
 كل التفاصيل في [صفحة الإصدار](https://github.com/IISADIQ1/minecraft-ai-architect/releases/latest).
 
@@ -58,7 +59,7 @@
 
 ### بالكتابة والصور
 
-**1. حمّل الملف.** افتح [صفحة أحدث نسخة](https://github.com/IISADIQ1/minecraft-ai-architect/releases/latest)، وانزل تحت لين كلمة **Assets**. اضغط الملف اللي اسمه `Minecraft-AI-Architect-Setup` وآخره <code dir="ltr">.exe</code>، وحجمه تقريباً 150 ميقا. ملفات <code dir="ltr">.blockmap</code> و `latest.yml` و Source code ما تحتاجها.
+**1. حمّل الملف.** افتح [صفحة أحدث نسخة](https://github.com/IISADIQ1/minecraft-ai-architect/releases/latest)، وانزل تحت لين كلمة **Assets**. اضغط الملف اللي اسمه `Minecraft-AI-Architect-Setup` وآخره <code dir="ltr">.exe</code>، وحجمه تقريباً 170 ميقا. ملفات <code dir="ltr">.blockmap</code> و `latest.yml` و Source code ما تحتاجها.
 
 <img src="docs/images/step1.webp" width="100%" alt="الملف المطلوب في قائمة Assets">
 
@@ -75,6 +76,14 @@
 <img src="docs/images/step4.webp" width="100%" alt="زر Run anyway في شاشة ويندوز">
 
 > ويندوز يطلع هالشاشة لأن البرنامج ما عليه توقيع رقمي. حمّله من هذي الصفحة بس، ولا تكمل إذا جاك الملف من مكان ثاني.
+
+**الملف أو البرنامج ما يفتح؟** أحياناً ويندوز يحط حظر على الملف لأنه نازل من الإنترنت. حله كذا:
+
+1. اضغط على الملف بالزر اليمين واختر **Properties** (الخصائص).
+2. تحت في الصفحة الأولى علّم على **Unblock** (إلغاء الحظر).
+3. اضغط **OK** (موافق) وافتح الملف مرة ثانية.
+
+لو ما لقيت كلمة Unblock، فالملف ما عليه حظر.
 
 **5. خله يتثبت لحاله**، وبعدها افتحه من أيقونته على سطح المكتب. أول مرة ياخذ وقت أطول، فلا تسكره. وخل النت شغّال عشان تنزل صور البلوكات.
 
@@ -110,7 +119,13 @@
 
 **وين تنحفظ مشاريعي؟** في جهازك. اللي تنشره في المجتمع بس يشوفه غيرك. التفاصيل في [سياسة الخصوصية](PRIVACY.md).
 
-**واجهتك مشكلة؟** اضغط أيقونة السماعة فوق داخل البرنامج، أو [اكتبها هنا](https://github.com/IISADIQ1/minecraft-ai-architect/issues).
+**ضغطت على الملف وما صار شي؟** ممكن ويندوز حاظره. اضغط عليه بالزر اليمين، ثم **Properties** (الخصائص)، وعلّم على **Unblock** (إلغاء الحظر)، ثم **OK**.
+
+**واجهتك مشكلة؟** اضغط أيقونة السماعة فوق داخل البرنامج، أو ادخل [سيرفر الدسكورد](https://discord.gg/MzqXhuHAx8)، أو [اكتبها هنا](https://github.com/IISADIQ1/minecraft-ai-architect/issues).
+
+## سيرفر الدسكورد
+
+أخبار الأدوات والتحديثات والدعم كلها هني: **[ادخل السيرفر](https://discord.gg/MzqXhuHAx8)**
 
 </div>
 
@@ -122,12 +137,14 @@ Minecraft AI Architect is a free Windows app for Minecraft Java. Describe a buil
 
 **Install**
 
-1. Open the [latest release](https://github.com/IISADIQ1/minecraft-ai-architect/releases/latest), scroll to **Assets** and download the file ending in `.exe` (about 150 MB).
+1. Open the [latest release](https://github.com/IISADIQ1/minecraft-ai-architect/releases/latest), scroll to **Assets** and download the file ending in `.exe` (about 170 MB).
 2. If your browser asks, choose **Keep**.
-3. Open the file. If Windows shows a blue screen, choose **More info**, then **Run anyway**. It appears because the app is not code-signed, so only use the file from this page.
+3. Open the file. If Windows shows a blue screen, choose **More info**, then **Run anyway**. It appears because the app is not code-signed, so only use the file from this page. If the file does not open at all, right-click it, choose **Properties**, tick **Unblock** at the bottom, press **OK** and open it again.
 4. Open the app from your desktop and sign in with Google, Discord or email. The first start takes longer.
 
 Needs 64-bit Windows 10 or 11. Updates install through the app.
+
+Questions and news: [join our Discord](https://discord.gg/MzqXhuHAx8).
 
 ---
 
