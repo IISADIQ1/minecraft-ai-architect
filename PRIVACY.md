@@ -1,6 +1,6 @@
 # Privacy Policy — Minecraft AI Architect
 
-_Last updated: 26 December 2026_
+_Last updated: 30 December 2026_
 
 Minecraft AI Architect is a free desktop program that turns a description into a Minecraft building.
 
@@ -26,7 +26,12 @@ It reads messages to block spam, banned words and invitations, and to count leve
 messages in its database. When a message is edited or deleted, a copy is posted in a private log channel that only the
 moderators of the server can read, together with joins, leaves and moderation actions.
 
-The bot does not read private messages between members and does not send any of this to anyone else. To have your data
+The bot answers questions about the program. For this, messages in the public rooms that look like a question, and
+messages that mention the bot or reply to one of its answers (in any room), are sent to Google's Gemini service without
+your name or user ID. We use its free plan, where Google may use what is sent to improve its products. Do not write
+personal information in them. Messages in tickets and staff rooms are not sent unless they call the bot this way.
+
+The bot does not read private messages between members and does not send anything else to anyone. To have your data
 removed, open a ticket in the server or use the address below.
 ## The community
 Buildings you choose to **publish** (their blocks, name, description, picture and your display name) are
