@@ -21,6 +21,9 @@ a machine run by the owner of the server:
   tickets you open, and giveaways you enter;
 - the settings of the server.
 
+When the staff close a ticket, the bot sends you the whole conversation in a private message, keeps a text copy in a
+private staff room, and deletes the ticket's room.
+
 When somebody joins, the bot uses their display name and avatar to draw a welcome picture and posts it in the server.
 It reads messages to block spam, banned words and invitations, and to count level points; it does not store the
 messages in its database. When a message is edited or deleted, a copy is posted in a private log channel that only the
