@@ -1,6 +1,6 @@
 # Privacy Policy — Minecraft AI Architect
 
-_Last updated: 31 December 2026_
+_Last updated: 2 January 2027_
 
 Minecraft AI Architect is a free desktop program that turns a description into a Minecraft building.
 
@@ -29,8 +29,9 @@ It reads messages to block spam, banned words and invitations, and to count leve
 messages in its database. When a message is edited or deleted, a copy is posted in a private log channel that only the
 moderators of the server can read, together with joins, leaves and moderation actions.
 
-The bot answers questions about the program. For this, messages in the public rooms that look like a question, and
-messages that mention the bot or reply to one of its answers (in any room), are sent to Google's Gemini service without
+The bot answers questions about the program and about the server. For this, messages in the public rooms that look like a question, and
+messages that mention the bot or reply to one of its answers (in any room), together with your last few questions to the
+bot in that room and its answers (kept in memory for 15 minutes), are sent to Google's Gemini service without
 your name or user ID. We use its free plan, where Google may use what is sent to improve its products. Do not write
 personal information in them. Messages in tickets and staff rooms are not sent unless they call the bot this way.
 
@@ -39,10 +40,10 @@ removed, open a ticket in the server or use the address below.
 
 ## Instagram replies
 The same bot can answer on our Instagram account (iisadiq.3d). When this is on, it reads new comments on our posts and
-new direct messages sent to that account, through Instagram's official service. Everyone who comments may get one
-automatic private message a day (more if they ask questions on several posts), those who ask a question may also get
-a public reply under their comment, and direct messages about any topic get an automatic answer. The first automatic
-message of the day says that it is automatic, and the later ones start with a robot sign (🤖).
+new direct messages sent to that account, through Instagram's official service. Comments may get an automatic public
+reply under them. Those who ask how to get the program also get its link in a private message. Direct messages get an
+automatic answer about the program and Minecraft; for anything else the bot says that the owner will answer. Automatic
+messages start with a robot sign (🤖) or say that they are automatic.
 
 To write the answer, the text of your comment (with the caption of the post) or of your direct message, together with
 up to 10 of the latest messages in that conversation from the last 24 hours, is sent to Google's Gemini service, under
